@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>SoD Analyzer</title>
+    <link rel="icon" href="mark.svg" />
+    <link href="base.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="print" class="print"></div>
+    <input hidden type="file" accept=".csv,.json" id="file" />
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" hidden role="status"></div>
+    <noscript>Enable JavaScript to run this offline tool.</noscript>
+    <script src="engine.js"></script>
+    <script src="examples.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
